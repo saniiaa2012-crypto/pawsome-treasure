@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop — Pawsome Treasures 🛍️</title>
+    <meta name="description"
+        content="Browse our curated collection of premium pet care products. Dog care, cat care, grooming, toys, food & treats, accessories.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span>Pawsome Treasures</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html" class="active">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn" onclick="openModal('loginModal')" title="Account">👤</button>
+                <button class="icon-btn" id="wishlistBtn" title="Wishlist">♥<span class="badge"
+                        id="wishlistCount">0</span></button>
+                <a href="cart.html" class="icon-btn" title="Cart">🛒<span class="badge" id="cartCount">0</span></a>
+                <button class="hamburger" id="hamburger"
+                    aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Products 🛍️</h1>
+            <p class="breadcrumb"><a href="index.html">Home</a> / Shop</p>
+        </div>
+    </div>
+
+    <!-- SHOP SECTION -->
+    <section class="shop-content">
+        <div class="container">
+            <div class="shop-controls">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search products..." id="shopSearch">
+                    <button>🔍</button>
+                </div>
+                <div class="filter-btns">
+                    <button class="filter-btn active" onclick="setFilter('all', this)">All</button>
+                    <button class="filter-btn" onclick="setFilter('dog', this)">🐕 Dog Care</button>
+                    <button class="filter-btn" onclick="setFilter('cat', this)">🐈 Cat Care</button>
+                    <button class="filter-btn" onclick="setFilter('grooming', this)">✂️ Grooming</button>
+                    <button class="filter-btn" onclick="setFilter('toys', this)">🎾 Toys</button>
+                    <button class="filter-btn" onclick="setFilter('food', this)">🍖 Food</button>
+                    <button class="filter-btn" onclick="setFilter('accessories', this)">🎀 Accessories</button>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- DISCOUNT BANNER -->
+    <section class="discount-banner">
+        <div class="container">
+            <h2>🐾 Use code PAWSOME20 for 20% off!</h2>
+            <p>Valid on all orders above ₹999. Don't miss out!</p>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Updated! 💌</h2>
+            <p>Subscribe for deals and new product alerts</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email..." required>
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">🐾 Pawsome Treasures</div>
+                    <p>Premium pet care products crafted with love.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Dog Care</a></li>
+                        <li><a href="#">Cat Care</a></li>
+                        <li><a href="#">Grooming</a></li>
+                        <li><a href="#">Toys</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Pet Street, Mumbai</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@pawsometreasures.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Pawsome Treasures. Made with ❤️ for pets.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modals -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal"><button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+            <h2>Welcome Back! 🐾</h2>
+            <form id="loginForm">
+                <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group"><label>Password</label><input type="password" placeholder="Enter password"
+                        required></div><button type="submit" class="btn-primary">Login</button>
+            </form>
+            <div class="modal-footer">Don't have an account? <a href="#"
+                    onclick="switchModal('loginModal','signupModal')">Sign Up</a></div>
+        </div>
+    </div>
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal"><button class="modal-close" onclick="closeModal('signupModal')">✕</button>
+            <h2>Join Pawsome! 🎉</h2>
+            <form id="signupForm">
+                <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group"><label>Password</label><input type="password" placeholder="Create password"
+                        required></div><button type="submit" class="btn-primary">Create Account</button>
+            </form>
+            <div class="modal-footer">Already have an account? <a href="#"
+                    onclick="switchModal('signupModal','loginModal')">Login</a></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

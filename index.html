@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsome Treasures — Because Your Pets Deserve the Best 🐾</title>
+    <meta name="description"
+        content="Pawsome Treasures - Premium pet care products for dogs and cats. Shop food, toys, grooming supplies, and accessories with love.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🐾</span>
+                Pawsome Treasures
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn" id="searchToggle" title="Search">🔍</button>
+                <button class="icon-btn" onclick="openModal('loginModal')" title="Account">👤</button>
+                <button class="icon-btn" id="wishlistBtn" title="Wishlist">
+                    ♥
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <a href="cart.html" class="icon-btn" title="Cart">
+                    🛒
+                    <span class="badge" id="cartCount">0</span>
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">🌟 #1 Pet Care Store</span>
+                <h1>Because Your Pets<br>Deserve the <span>Best</span> 🐾</h1>
+                <p>Discover premium quality products crafted with love for your furry, feathered, and finned friends.
+                    From gourmet treats to cozy beds — we've got it all!</p>
+                <div class="hero-buttons">
+                    <a href="shop.html" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="about.html" class="btn-secondary">Our Story <i class="fas fa-heart"></i></a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>10K+</h3>
+                        <p>Happy Pets</p>
+                    </div>
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Products</p>
+                    </div>
+                    <div class="stat">
+                        <h3>4.9★</h3>
+                        <p>Rating</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-banner.png" alt="Happy pets">
+                <div class="floating-card top-card">⭐ Trusted by 10K+ Pet Parents</div>
+                <div class="floating-card bottom-card">🚚 Free Shipping on ₹999+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee-banner">
+        <div class="marquee-content">
+            <span>🐶 Free Shipping on Orders ₹999+ &nbsp;&nbsp;|&nbsp;&nbsp; 🐱 Use Code PAWSOME20 for 20% Off
+                &nbsp;&nbsp;|&nbsp;&nbsp; 🎉 New Arrivals Every Week &nbsp;&nbsp;|&nbsp;&nbsp; 💝 100% Pet-Safe Products
+                &nbsp;&nbsp;|&nbsp;&nbsp; 🐶 Free Shipping on Orders ₹999+ &nbsp;&nbsp;|&nbsp;&nbsp; 🐱 Use Code
+                PAWSOME20 for 20% Off &nbsp;&nbsp;|&nbsp;&nbsp; 🎉 New Arrivals Every Week &nbsp;&nbsp;|&nbsp;&nbsp; 💝
+                100% Pet-Safe Products</span>
+        </div>
+    </div>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="categories" id="categories">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Shop by Category</h2>
+                <p>Everything your furry friend needs, all in one place</p>
+                <span class="paw-divider">🐾 🐾 🐾</span>
+            </div>
+            <div class="category-grid">
+                <a href="shop.html?cat=dog" class="category-card animate-on-scroll">
+                    <div class="cat-icon">🐕</div>
+                    <h4>Dog Care</h4>
+                    <p>120+ Products</p>
+                </a>
+                <a href="shop.html?cat=cat" class="category-card animate-on-scroll">
+                    <div class="cat-icon">🐈</div>
+                    <h4>Cat Care</h4>
+                    <p>95+ Products</p>
+                </a>
+                <a href="shop.html?cat=grooming" class="category-card animate-on-scroll">
+                    <div class="cat-icon">✂️</div>
+                    <h4>Grooming</h4>
+                    <p>60+ Products</p>
+                </a>
+                <a href="shop.html?cat=toys" class="category-card animate-on-scroll">
+                    <div class="cat-icon">🎾</div>
+                    <h4>Toys</h4>
+                    <p>85+ Products</p>
+                </a>
+                <a href="shop.html?cat=food" class="category-card animate-on-scroll">
+                    <div class="cat-icon">🍖</div>
+                    <h4>Food & Treats</h4>
+                    <p>110+ Products</p>
+                </a>
+                <a href="shop.html?cat=accessories" class="category-card animate-on-scroll">
+                    <div class="cat-icon">🎀</div>
+                    <h4>Accessories</h4>
+                    <p>70+ Products</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURED PRODUCTS ===== -->
+    <section class="featured-products" id="featured">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Featured Products ✨</h2>
+                <p>Handpicked favorites loved by pets and pet parents alike</p>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DISCOUNT BANNER ===== -->
+    <section class="discount-banner animate-on-scroll">
+        <div class="container">
+            <h2>🐾 Mega Pet Sale — Up to 40% Off!</h2>
+            <p>Spoil your fur babies with premium products at unbeatable prices. Limited time only!</p>
+            <a href="shop.html" class="btn-primary">Grab the Deals <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Happy Tails 💬</h2>
+                <p>See what pet parents are saying about us</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-header">
+                        <img src="images/testimonials.png" alt="Sarah" class="testimonial-avatar">
+                        <div>
+                            <h4>Sarah & Max 🐕</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Max absolutely loves the organic treats! The quality is amazing and I love that everything is
+                        pet-safe. Pawsome Treasures is our go-to store now!"</p>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-header">
+                        <img src="images/testimonials.png" alt="Mike" class="testimonial-avatar">
+                        <div>
+                            <h4>Mike & Luna 🐈</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Luna is so picky, but she adores the grooming products from here. The lavender shampoo makes her
+                        coat so shiny. Highly recommend this store!"</p>
+                </div>
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="testimonial-header">
+                        <img src="images/testimonials.png" alt="Priya" class="testimonial-avatar">
+                        <div>
+                            <h4>Priya & Bruno 🐶</h4>
+                            <p>Verified Buyer</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Fast delivery and amazing products! Bruno's new bed is his favorite spot. Customer service was
+                        super helpful too. 5 stars all the way!"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="blog-section" id="blog">
+        <div class="container">
+            <div class="section-title animate-on-scroll">
+                <h2>Pet Care Blog 📚</h2>
+                <p>Tips, tricks, and love notes for your furry friends</p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Pet Health Tips">
+                    <div class="blog-info">
+                        <span class="blog-date">April 15, 2026</span>
+                        <h3>10 Essential Health Tips for Your Puppy</h3>
+                        <p>Keep your new puppy happy and healthy with these vet-approved tips covering nutrition,
+                            exercise, and preventive care.</p>
+                        <a href="blog.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Grooming Guide">
+                    <div class="blog-info">
+                        <span class="blog-date">April 10, 2026</span>
+                        <h3>The Ultimate Cat Grooming Guide</h3>
+                        <p>From brushing to nail trimming, learn how to keep your feline friend looking and feeling
+                            their absolute best.</p>
+                        <a href="blog.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Pet Nutrition">
+                    <div class="blog-info">
+                        <span class="blog-date">April 5, 2026</span>
+                        <h3>Best Foods for Your Dog's Nutrition</h3>
+                        <p>Understanding your dog's dietary needs is crucial. Here's our complete guide to balanced
+                            meals and healthy treats.</p>
+                        <a href="blog.html" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Join the Pawsome Family! 💌</h2>
+            <p>Get exclusive deals, pet care tips, and new product alerts straight to your inbox</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email address..." required>
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">🐾 Pawsome Treasures</div>
+                    <p>Your one-stop destination for premium pet care products. We believe every pet deserves the best —
+                        crafted with love, care, and quality.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="shop.html">Dog Care</a></li>
+                        <li><a href="shop.html">Cat Care</a></li>
+                        <li><a href="shop.html">Grooming</a></li>
+                        <li><a href="shop.html">Toys</a></li>
+                        <li><a href="shop.html">Food & Treats</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Pet Street, Mumbai, India</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@pawsometreasures.com</li>
+                        <li>🕐 Mon-Sat: 9 AM – 8 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Pawsome Treasures. Made with ❤️ for pets everywhere.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+            <h2>Welcome Back! 🐾</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter password" required>
+                </div>
+                <button type="submit" class="btn-primary">Login</button>
+            </form>
+            <div class="modal-footer">
+                Don't have an account? <a href="#" onclick="switchModal('loginModal','signupModal')">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal('signupModal')">✕</button>
+            <h2>Join Pawsome! 🎉</h2>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create password" required>
+                </div>
+                <button type="submit" class="btn-primary">Create Account</button>
+            </form>
+            <div class="modal-footer">
+                Already have an account? <a href="#" onclick="switchModal('signupModal','loginModal')">Login</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart — Pawsome Treasures 🛒</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span>Pawsome Treasures</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="icon-btn">🛒<span class="badge" id="cartCount">0</span></a>
+                <button class="hamburger" id="hamburger"
+                    aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Your Cart 🛒</h1>
+            <p class="breadcrumb"><a href="index.html">Home</a> / <a href="shop.html">Shop</a> / Cart</p>
+        </div>
+    </div>
+
+    <section class="cart-section">
+        <div class="container">
+            <div class="cart-grid">
+                <div class="cart-items" id="cartItems">
+                    <!-- Populated by JS -->
+                </div>
+                <div class="cart-summary" id="cartSummary">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggested Products -->
+    <section class="featured-products" style="padding: 60px 0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>You Might Also Like ✨</h2>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">🐾 Pawsome Treasures</div>
+                    <p>Premium pet care products crafted with love.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Pet Street, Mumbai</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@pawsometreasures.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>We Accept</h4>
+                    <p style="font-size:1.5rem;">💳 🏦 📱</p>
+                    <p style="font-size:0.85rem; margin-top:8px;">Visa, Mastercard, UPI, Net Banking, COD</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Pawsome Treasures. Made with ❤️ for pets.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="script.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', renderCartPage);</script>
+</body>
+
+</html>

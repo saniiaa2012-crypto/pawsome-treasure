@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Care Blog — Pawsome Treasures 📚</title>
+    <meta name="description"
+        content="Expert tips on pet care, grooming, nutrition, and health from the Pawsome Treasures team.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">🐾</span>Pawsome Treasures</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="icon-btn">🛒<span class="badge" id="cartCount">0</span></a>
+                <button class="hamburger" id="hamburger"
+                    aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Pet Care Blog 📚</h1>
+            <p class="breadcrumb"><a href="index.html">Home</a> / Blog</p>
+        </div>
+    </div>
+
+    <section style="padding: 60px 0;">
+        <div class="container">
+            <div class="blog-grid">
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Puppy Health Tips">
+                    <div class="blog-info">
+                        <span class="blog-date">April 15, 2026 • 5 min read</span>
+                        <h3>10 Essential Health Tips for Your New Puppy</h3>
+                        <p>Bringing home a new puppy is exciting! Here are vet-approved tips to ensure your pup stays
+                            healthy, happy, and full of energy from day one.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Cat Grooming Guide">
+                    <div class="blog-info">
+                        <span class="blog-date">April 10, 2026 • 7 min read</span>
+                        <h3>The Ultimate Cat Grooming Guide for Beginners</h3>
+                        <p>From brushing techniques to nail trimming, learn everything you need to keep your feline
+                            friend looking fabulous and feeling comfortable.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Dog Nutrition">
+                    <div class="blog-info">
+                        <span class="blog-date">April 5, 2026 • 6 min read</span>
+                        <h3>Best Foods for Your Dog's Complete Nutrition</h3>
+                        <p>Understanding your dog's dietary needs is crucial for their health. Our complete guide covers
+                            balanced meals and healthy treat options.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Pet Exercise">
+                    <div class="blog-info">
+                        <span class="blog-date">March 28, 2026 • 4 min read</span>
+                        <h3>Fun Exercise Ideas to Keep Your Pet Active</h3>
+                        <p>Physical activity is vital for your pet's well-being. Discover creative and fun ways to keep
+                            dogs and cats active and entertained indoors and outdoors.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Pet Anxiety">
+                    <div class="blog-info">
+                        <span class="blog-date">March 20, 2026 • 8 min read</span>
+                        <h3>Understanding & Managing Pet Anxiety</h3>
+                        <p>Does your pet get anxious during thunderstorms or when left alone? Learn how to identify
+                            signs of anxiety and effective calming techniques.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="blog-card animate-on-scroll">
+                    <img src="images/blog.png" alt="Seasonal Care">
+                    <div class="blog-info">
+                        <span class="blog-date">March 15, 2026 • 5 min read</span>
+                        <h3>Seasonal Pet Care: Summer Edition ☀️</h3>
+                        <p>Summer brings unique challenges for pet care. From hydration tips to heat stroke prevention,
+                            keep your furry friend safe and cool this season.</p>
+                        <a href="#" class="blog-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Never Miss a Post! 💌</h2>
+            <p>Subscribe for weekly pet care tips and expert advice</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email..." required>
+                <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">🐾 Pawsome Treasures</div>
+                    <p>Premium pet care products crafted with love.</p>
+                    <div class="footer-social"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i
+                                class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a
+                            href="#"><i class="fab fa-youtube"></i></a></div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Dog Care</a></li>
+                        <li><a href="#">Cat Care</a></li>
+                        <li><a href="#">Grooming</a></li>
+                        <li><a href="#">Toys</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>📍 123 Pet Street, Mumbai</li>
+                        <li>📞 +91 98765 43210</li>
+                        <li>✉️ hello@pawsometreasures.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Pawsome Treasures. Made with ❤️ for pets.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <button class="back-to-top" id="backToTop">↑</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
